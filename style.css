@@ -181,11 +181,14 @@ h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
 .note { margin-top: 14px; font-size: 12.5px; line-height: 1.8; color: var(--sub); }
 .mid-cta { margin-top: 32px; }
 
-.spec { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); }
-.spec th, .spec td { padding: 13px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.spec { width: 100%; border-collapse: collapse; font-size: clamp(10.5px, 2.85vw, 13.5px); line-height: 1.75; letter-spacing: .01em; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); }
+.spec th, .spec td { padding: 11px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .spec tr:last-child th, .spec tr:last-child td { border-bottom: 0; }
-.spec th { width: 6.2em; font-weight: 700; color: var(--navy); background: var(--blue-tint); white-space: nowrap; }
+.spec th { width: 1%; font-weight: 700; color: var(--navy); background: var(--blue-tint); white-space: nowrap; }
 .spec td { color: var(--text); }
+@media (max-width: 520px) {
+  .spec th, .spec td { padding: 10px 9px; }
+}
 
 /* ===== お悩み ===== */
 .worry { list-style: none; display: grid; gap: 10px; }
